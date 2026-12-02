@@ -21,13 +21,13 @@
 Summary:	Vim-fork focused on extensibility and agility
 Summary(pl.UTF-8):	Odgałęzienie Vima skupiające się na rozszerzalności i zwinności
 Name:		neovim
-Version:	0.12.6
-Release:	2
+Version:	0.12.7
+Release:	1
 License:	Apache v2.0
 Group:		Applications/Editors/Vim
 # Source0Download: https://github.com/neovim/neovim/releases
 Source0:	https://github.com/neovim/neovim/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	8018bcb25bdc0fab5e046f6ff2b8cdbd
+# Source0-md5:	eae5b3778c134721333d138e1b66415e
 URL:		https://neovim.io/
 Source2:	%{name}.svg
 Patch0:		desktop.patch
@@ -127,6 +127,7 @@ Pliki desktop dla Neovima.
 	-DLUA_PRG=%{!?with_prefer_lua:/usr/bin/luajit}%{?with_prefer_lua:/usr/bin/lua5.1} \
 	-DLUA_INCLUDE_DIR=/usr/include/lua5.1 \
 	-DUSE_BUNDLED=OFF \
+	-DUSE_BUNDLED_TS_PARSERS=ON \
 	-DENABLE_JEMALLOC=ON \
 	-DLPEG_LIBRARY=%{lpeg_library} \
 	-DLUV_INCLUDE_DIR=%{luv_includedir} \
